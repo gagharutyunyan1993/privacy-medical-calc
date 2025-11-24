@@ -1,0 +1,48 @@
+{
+    "id": "score2",
+    "title": "SCORE2 Cardiovascular Risk",
+    "description": "10-year risk of fatal and non-fatal cardiovascular disease events in populations at low CVD risk.",
+    "inputs": [
+        {
+            "name": "age",
+            "label": "Age (years)",
+            "type": "number",
+            "min": 40,
+            "max": 69
+        },
+        {
+            "name": "gender",
+            "label": "Gender",
+            "type": "select",
+            "options": [
+                "Male",
+                "Female"
+            ]
+        },
+        {
+            "name": "smoker",
+            "label": "Smoker",
+            "type": "select",
+            "options": [
+                "No",
+                "Yes"
+            ]
+        },
+        {
+            "name": "sbp",
+            "label": "Systolic Blood Pressure (mmHg)",
+            "type": "number",
+            "min": 90,
+            "max": 200
+        },
+        {
+            "name": "chol",
+            "label": "Non-HDL Cholesterol (mmol/L)",
+            "type": "number",
+            "min": 1,
+            "max": 10,
+            "step": 0.1
+        }
+    ],
+    "python_function": "calculate_score2"
+}

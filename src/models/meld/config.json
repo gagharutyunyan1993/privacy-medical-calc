@@ -1,0 +1,29 @@
+{
+    "id": "meld_score",
+    "title": "MELD Score Calculator",
+    "description": "Model for End-Stage Liver Disease (MELD) is a reliable measure of mortality risk in patients with end-stage liver disease.",
+    "inputs": [
+        {
+            "name": "bilirubin",
+            "label": "Bilirubin (mg/dL)",
+            "type": "number",
+            "min": 0,
+            "step": 0.1
+        },
+        {
+            "name": "inr",
+            "label": "INR",
+            "type": "number",
+            "min": 0,
+            "step": 0.1
+        },
+        {
+            "name": "creatinine",
+            "label": "Creatinine (mg/dL)",
+            "type": "number",
+            "min": 0,
+            "step": 0.1
+        }
+    ],
+    "python_function": "calculate_meld"
+}
