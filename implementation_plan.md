@@ -1,32 +1,38 @@
-# Implementation Plan - Phase 3: Validation & Pilot
+# Implementation Plan - Phase 5: Polish & SEO
 
-**Goal:** Get the MVP into the hands of users (investors/doctors) by deploying it to a public URL and providing a compelling sales script.
+**Goal:** Address user feedback by implementing professional routing, SEO optimization, and a richer UI.
 
 ## User Review Required
 > [!IMPORTANT]
-> **Deployment Target:** I will configure the project for **GitHub Pages** as it's free and easiest for static sites. If you prefer Vercel or Netlify, please let me know.
+> **Architecture Change:** I will switch from simple state-based navigation to **React Router**. This means the URL will change (e.g., `website.com/app`).
 
 ## Proposed Changes
 
-### Deployment Configuration
-#### [MODIFY] [vite.config.js](file:///c:/Users/HAGA/Desktop/test/New%20folder%20%282%29/vite.config.js)
-- Update `base` path for GitHub Pages (if needed).
-- Ensure build settings are optimized for production.
+### 1. Routing & Architecture
+#### [NEW] [Dependencies]
+- `react-router-dom`: For standard routing.
+- `react-helmet-async`: For managing `<head>` (SEO title, description).
 
-#### [NEW] [deploy.sh](file:///c:/Users/HAGA/Desktop/test/New%20folder%20%282%29/deploy.sh)
-- A simple script to build and deploy to `gh-pages` branch.
+#### [MODIFY] [App.jsx](file:///c:/Users/HAGA/Desktop/test/New%20folder%20%282%29/src/App.jsx)
+- Wrap in `BrowserRouter`.
+- Define routes:
+    - `/` -> `LandingPage`
+    - `/app` -> `CalculatorApp` (Refactored from current App.jsx)
+    - `/privacy` -> `PrivacyPolicy` (New placeholder)
 
-### Sales Materials
-#### [NEW] [DEMO_SCRIPT.md](file:///c:/Users/HAGA/Desktop/test/New%20folder%20%282%29/DEMO_SCRIPT.md)
-- A step-by-step guide for the "Airplane Mode" demo.
-- Talking points for each step ("Privacy", "Speed", "Compliance").
+### 2. SEO Optimization
+#### [MODIFY] [index.html](file:///c:/Users/HAGA/Desktop/test/New%20folder%20%282%29/index.html)
+- Add base meta tags.
+
+#### [MODIFY] [LandingPage.jsx](file:///c:/Users/HAGA/Desktop/test/New%20folder%20%282%29/src/components/LandingPage.jsx)
+- Use `<Helmet>` to set unique title/description.
+- Add OpenGraph tags (for sharing on LinkedIn/Twitter).
+
+### 3. UI Polish
+#### [MODIFY] [LandingPage.jsx](file:///c:/Users/HAGA/Desktop/test/New%20folder%20%282%29/src/components/LandingPage.jsx)
+- Expand Footer with real links (even if placeholders).
+- Improve "Primitive" design with more whitespace and better typography.
 
 ## Verification Plan
-
-### Automated Tests
-- **Build Check:** Run `npm run build` locally to ensure no errors.
-- **Preview:** Run `npm run preview` to test the production build locally.
-
-### Manual Verification
-1.  **Deploy:** Push to GitHub and verify the live URL works.
-2.  **Demo Run:** Follow the `DEMO_SCRIPT.md` exactly to verify the flow makes sense.
+1.  **Routing:** Verify clicking "Launch App" changes URL to `/app` and back button works.
+2.  **SEO:** Inspect Page Source to verify `<title>` and `<meta name="description">` are present.

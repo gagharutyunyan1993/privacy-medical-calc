@@ -1,14 +1,36 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-eval' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; connect-src https://cdn.jsdelivr.net; img-src 'self' data:;">
-    <title>Privacy-First Medical Calculator</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy-First Medical Risk Calculator</title>
+  <meta name="description"
+    content="Secure, offline medical risk calculator running 100% in your browser. GDPR compliant by design." />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://gagharutyunyan1993.github.io/privacy-medical-calc/" />
+  <meta property="og:title" content="Privacy-First Medical Risk Calculator" />
+  <meta property="og:description" content="Secure, offline medical risk calculator running 100% in your browser." />
+  <meta property="og:image" content="https://gagharutyunyan1993.github.io/privacy-medical-calc/og-image.png" />
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://gagharutyunyan1993.github.io/privacy-medical-calc/" />
+  <meta property="twitter:title" content="Privacy-First Medical Risk Calculator" />
+  <meta property="twitter:description"
+    content="Secure, offline medical risk calculator running 100% in your browser." />
+  <meta property="twitter:image" content="https://gagharutyunyan1993.github.io/privacy-medical-calc/og-image.png" />
+
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self' https://cdn.jsdelivr.net 'unsafe-eval' 'unsafe-inline'; connect-src 'self' https://cdn.jsdelivr.net; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; font-src 'self' data:;">
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
 </html>
